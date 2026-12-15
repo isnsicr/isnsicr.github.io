@@ -1,0 +1,78 @@
+{
+  "N": 103536,
+  "base_features": [
+    "H",
+    "P",
+    "I",
+    "L",
+    "N10",
+    "A10",
+    "M10",
+    "N25",
+    "A25",
+    "M25",
+    "N50",
+    "A50",
+    "M50",
+    "Relief4",
+    "Volume4",
+    "Exposure4",
+    "Relief8",
+    "Volume8",
+    "Exposure8",
+    "Relief20",
+    "Volume20",
+    "Exposure20",
+    "Slope2"
+  ],
+  "base_finite": true,
+  "visibility_coverage": {
+    "Jut_area": {
+      "available": 4041,
+      "missing": 99495,
+      "provisional_teacher_available": 1041
+    },
+    "A_vis": {
+      "available": 0,
+      "missing": 103536,
+      "provisional_teacher_available": 0
+    },
+    "GlobalAvis": {
+      "available": 386,
+      "missing": 103150,
+      "provisional_teacher_available": 125
+    }
+  },
+  "provisional_teachers": 1053,
+  "complete_rows": 0,
+  "source_counts": [
+    {
+      "source": "national_jut_sample",
+      "matched_rows": 4041,
+      "added": 4041
+    },
+    {
+      "source": "global_avis_top100",
+      "matched_rows": 100,
+      "added": 100
+    },
+    {
+      "source": "ai-n-meizan-region (21).csv",
+      "matched_rows": 100,
+      "added": 90
+    },
+    {
+      "source": "ai-n-meizan-region (22).csv",
+      "matched_rows": 100,
+      "added": 100
+    },
+    {
+      "source": "ai-n-meizan-region (23).csv",
+      "matched_rows": 100,
+      "added": 96
+    }
+  ],
+  "conflicts": [],
+  "training_ready": false,
+  "note": "National Jut and global Avis are raw values; domestic Avis not recovered. Missing values not imputed. Teacher identities provisional."
+}
