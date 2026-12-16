@@ -36,3 +36,9 @@ Terrarium z7 の X107〜116、Y45〜55に周辺31枚を追加。陸域407,517セ
 ## 利用条件
 
 FABDEM © University of Bristol / Fathom。派生ランキングは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) で非商用提供します。標高は [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)（NOAA ETOPO1、NASA SRTM等）を加工。山名と照合には国土地理院「日本の主な山岳標高」、[map-jpn-org](https://github.com/anineco/map-jpn-org)、[GeoNames](https://www.geonames.org/)（CC BY 4.0）、旧AI-n名山を使用。[山と溪谷社の新五百名山](https://www.yamakei.co.jp/products/2826901626.html) は掲載番号を参照し、原リストは転載しません。
+
+## 地図と複数地域
+
+都道府県と市区町村は地図と一覧の両方から追加・解除できます。市区町村モードでは、都道府県を開いてから区域を選択します。政令指定都市全体は一覧から選べます。複数地域は和集合で、矩形はその範囲との共通部分です。地域内順位は山名検索や表示数の制限前に全国スコア降順で付け直します。全国スコアと全国順位は維持します。
+
+旧サイトの [都道府県](https://ai-n-meizan.ripeoak128.chatgpt.site/prefectures.json)、[市区町村](https://ai-n-meizan.ripeoak128.chatgpt.site/municipalities.json)、[所属](https://ai-n-meizan.ripeoak128.chatgpt.site/municipality-membership.json)、[候補](https://ai-n-meizan.ripeoak128.chatgpt.site/all-summits.json) を old- を各ファイル名の先頭に付けて保存し、research/regions.py にその保存ディレクトリを指定すると、地域データを再構築できます。旧サイトの[簡素化境界](https://github.com/mu373/election-202602-shugiin/blob/main/web/public/data/municipalities.geojson)と約500 mの近接判定を引き継ぎました。政令指定都市20市を含む1,925区分で、市区町村未登録は28座。所属は公開順位ではなく山頂IDで引きます。

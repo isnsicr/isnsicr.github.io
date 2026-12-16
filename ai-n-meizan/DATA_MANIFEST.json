@@ -4,15 +4,15 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "93a81adae52adf40d5d388ca904a0a9ef148ba3ff6e3a7a3057f01f05855c9f6",
-      "bytes": 6273,
+      "sha256": "4c1368d3d86079ba39a1125a4622ebd10e7c26bff94ff31b939f53da217605fc",
+      "bytes": 7601,
       "format": "md",
       "version": "v14"
     },
     {
       "path": "assets/app.js",
-      "sha256": "38db68f7b50c2220e134d2e9e14d407f569fe54e4ee8944d6cacbc7080613a81",
-      "bytes": 9437,
+      "sha256": "5c405a28ac47f3f63fac3fd2e8bec2f3cd836022baa2cf20a2b2bcc32eaddfab",
+      "bytes": 16041,
       "format": "js",
       "version": "v14"
     },
@@ -25,8 +25,8 @@
     },
     {
       "path": "assets/style.css",
-      "sha256": "9acd5222c66f333bbab429f7cf97ce6aab3769a01d2892cd8aeb295947426fd2",
-      "bytes": 3644,
+      "sha256": "bb5a422ade5297a826fa06902e7d0a13f1f11b997675b1c8866226405b38aa0a",
+      "bytes": 5041,
       "format": "css",
       "version": "v14"
     },
@@ -34,6 +34,48 @@
       "path": "data/aic.json.gz",
       "sha256": "dbca821a35e11a3954710827099e7b28748b71c58c37a1537a77a9bdf5fe9d78",
       "bytes": 289735,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/areas.json.gz",
+      "sha256": "d638e1910ef91ec0198fbb740ba3ffe13e093d625745fcdd5c7053ff75013e68",
+      "bytes": 319381,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/boundaries0.json.gz",
+      "sha256": "9613333c65b0ad6c7bdae13ca4e7da4bfdd810bebaccf408908140a978be3e0c",
+      "bytes": 234513,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/boundaries1.json.gz",
+      "sha256": "59a6c4f248ae8e6a6ccc83797e3a2ba71c1c54f450dab55ffcec88b94631cf73",
+      "bytes": 224668,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/boundaries2.json.gz",
+      "sha256": "0e422f013aadba598f1fb1982411c434340c49120b639f618b212198a159d83a",
+      "bytes": 237750,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/boundaries3.json.gz",
+      "sha256": "96785d2a59dd6bc78d921e874b317bda5e31979ed9273311934f0b55dc3d7d1f",
+      "bytes": 224932,
+      "format": "json.gz",
+      "version": "v14"
+    },
+    {
+      "path": "data/membership.json.gz",
+      "sha256": "e249b02993486c320cfcc45aec24442e6c29e1f1cbf27bb8bc8240a7a6768a15",
+      "bytes": 268472,
       "format": "json.gz",
       "version": "v14"
     },
@@ -648,8 +690,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "7d3dca801137e1388bb55ee56479fcbc90f65412fa600cecd0c04cc1cc5bef6a",
-      "bytes": 7126,
+      "sha256": "00d2c06d1d1d38271a02985ed25f794f680d261ada4fe70bf45924d67db4ca0d",
+      "bytes": 8877,
       "format": "html",
       "version": "v14"
     },
@@ -721,6 +763,13 @@
       "sha256": "d8c0621de42d459d70a0de07e4a1c7ab6d89973740458ec2d9a77f6e9d5bc143",
       "bytes": 457,
       "format": "toml",
+      "version": "v14"
+    },
+    {
+      "path": "research/regions.py",
+      "sha256": "15db85449826b4737d9bfd07238c5687aa124e51e57faf18d1c8df1faab7dddd",
+      "bytes": 1485,
+      "format": "py",
       "version": "v14"
     },
     {
