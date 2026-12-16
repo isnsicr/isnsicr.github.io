@@ -1,0 +1,457 @@
+[
+  {
+    "path": "terrarium_z7.zip",
+    "bytes": 7563135,
+    "sha256": "b2ed0c2ade01f38aa8dfad4df450daa2263ef1eb69a643f58e4c7030c90b6fb7",
+    "format": "zip",
+    "source": "local"
+  },
+  {
+    "path": "geometry_recovered.zip",
+    "bytes": 70560556,
+    "sha256": "7173c012cd93fa5fdabff35a686e4af3478aaa3529e0a9c07a4a1a7490b16e64",
+    "format": "zip",
+    "source": "local"
+  },
+  {
+    "path": "japan_land_z7.npy",
+    "bytes": 7209088,
+    "sha256": "dcdaff715d8ffcf63cca9bc31ad1c30134d3ed11d57d53d17979d5b16ac4b9dd",
+    "format": "npy",
+    "source": "local"
+  },
+  {
+    "path": "assemble_v14_features.py",
+    "bytes": 3286,
+    "sha256": "5e1892a5ec222248da3388d8bd358956a9ad4ab7b9b38512a4cb3f774ae540f4",
+    "format": "py",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/assemble_v14_features.py"
+  },
+  {
+    "path": "compute_v14_domestic.py",
+    "bytes": 1611,
+    "sha256": "0d082dbf6d1ca27110d8a8036c768024181e4a59fe8d61af8fd5581838a9946c",
+    "format": "py",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/compute_v14_domestic.py"
+  },
+  {
+    "path": "refine_v14_teachers.py",
+    "bytes": 5205,
+    "sha256": "16e575a6d5c1ef32a3aebe015d923c68841229f9d936a06bd2bb2205b4db6d43",
+    "format": "py",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/refine_v14_teachers.py"
+  },
+  {
+    "path": "select_v14_provisional.py",
+    "bytes": 3827,
+    "sha256": "e0dd17d03ea464bdb0dd733afd1db95f34b55a26d454ca359f083fa894af6d17",
+    "format": "py",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/select_v14_provisional.py"
+  },
+  {
+    "path": "test_v14_land_mask.py",
+    "bytes": 3421,
+    "sha256": "8ed83288fe72189a3d150c2c89979b962be5528722952e89205d0e0a8c211735",
+    "format": "py",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/test_v14_land_mask.py"
+  },
+  {
+    "path": "v14_domestic_checkpoint.csv",
+    "bytes": 20763,
+    "sha256": "62d62497a02aad6ca7af02b34a8c13c5bb51999ac76d669a4ec478cefb433847",
+    "format": "csv",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/v14_domestic_checkpoint.csv"
+  },
+  {
+    "path": "v14_feature_audit.json",
+    "bytes": 1521,
+    "sha256": "d84fbc87ed5b77f9c7ffccd8a5377af2feee55fce862254bc79d8fd073ede3f0",
+    "format": "json",
+    "source": "https://raw.githubusercontent.com/isnsicr/isnsicr.github.io/29342b91add4f9f086b50566ede26bff60267963/ai-n-meizan/research/v14_feature_audit.json"
+  },
+  {
+    "path": "features_v2.npz",
+    "bytes": 17721070,
+    "sha256": "ea0d554a63be6f113763600e230d0549e90d15f2771a1c64ad1d10a434b1f896",
+    "format": "npz",
+    "source": "local"
+  },
+  {
+    "path": "old-ai_n_meizan_v13.npz",
+    "bytes": 1123147,
+    "sha256": "4bf7c3da6aff5925a1371fca40586ebe1b39fb2a97cd24ee8f9d940b82ba7292",
+    "format": "npz",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/ai_n_meizan_v13.npz"
+  },
+  {
+    "path": "old-all-summits.json",
+    "bytes": 13303421,
+    "sha256": "0d78824235d6668e7ee7c71051c214a5206115522a39ab1f3c8f531f28909442",
+    "format": "json",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/all-summits.json"
+  },
+  {
+    "path": "old-model.json",
+    "bytes": 3657,
+    "sha256": "2b6d8c391f4fcb611e9ac52dc7acde32679ec2e9561ba14cc6348e9b95313b81",
+    "format": "json",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/model.json"
+  },
+  {
+    "path": "old-prefecture-membership.json",
+    "bytes": 493228,
+    "sha256": "e60bfc5c8be3cf5bc10d004aa0f63ac353e62c0440b44f73af46ad4cbde9f90e",
+    "format": "json",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/prefecture-membership.json"
+  },
+  {
+    "path": "old-prefectures.json",
+    "bytes": 787770,
+    "sha256": "3ea5cba70442619f25dd421742b4302baafb4fddc3302ce40806e086a7fc0154",
+    "format": "json",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/prefectures.json"
+  },
+  {
+    "path": "old-ranking.csv",
+    "bytes": 188940,
+    "sha256": "dce31e93bfe21ce05a239aa64dad0fefc2f35579582a870bddd523bab5cc85eb",
+    "format": "csv",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/ranking.csv"
+  },
+  {
+    "path": "old-regional-core.mjs",
+    "bytes": 3553,
+    "sha256": "f6ab0796d8fd5e8c6ed4fd5bf065daed662fed5601972446c68b5b63b9aa3e3f",
+    "format": "mjs",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/regional-core.mjs"
+  },
+  {
+    "path": "old-regional-features.bin",
+    "bytes": 13252608,
+    "sha256": "b346826acedaf93806286052ab583940496e9f41b6c7b47b65e6f815d41cc73d",
+    "format": "bin",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/regional-features.bin"
+  },
+  {
+    "path": "old-regional-model.json",
+    "bytes": 880,
+    "sha256": "3898b5ee09e130685dc9dbee4819831f4db3362d8aff386b919b2ce78da65b3f",
+    "format": "json",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/regional-model.json"
+  },
+  {
+    "path": "old-regional-worker.js",
+    "bytes": 959,
+    "sha256": "e949934783105eadfa04180263830ec0a41546946be37c414eaf56abddcf619b",
+    "format": "js",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/regional-worker.js"
+  },
+  {
+    "path": "old-regions.js",
+    "bytes": 19840,
+    "sha256": "b37227f3f6b1c03b64e1cb780a5ee07c029c1e5bd3e0b81b91789abf85549435",
+    "format": "js",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/regions.js"
+  },
+  {
+    "path": "old-teacher-matching.csv",
+    "bytes": 15319,
+    "sha256": "48d6c6b02d4009116f0dc77b6697f5f654660cff6c684a7aac9367bed7db7b49",
+    "format": "csv",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/teacher-matching.csv"
+  },
+  {
+    "path": "old-yamakei-matching.csv",
+    "bytes": 55571,
+    "sha256": "1369680103ac125c2ffe8b7c887a13d222bb7f9202d7b1b32ebb6bf2ba05fd4f",
+    "format": "csv",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/yamakei-matching.csv"
+  },
+  {
+    "path": "source.html",
+    "bytes": 29440,
+    "sha256": "74636731a16ffd65a6e6e6b0b557f2017fdb6f1ee6d47a335180e2a6124ea9ea",
+    "format": "html",
+    "source": "https://www.yamakei.co.jp/products/2826901626.html"
+  },
+  {
+    "path": "v14_features_partial.npz",
+    "bytes": 17755993,
+    "sha256": "fdd66240525c87dc581559414454b99c09219624d4e759ced365a8f4aa04aa78",
+    "format": "npz",
+    "source": "local"
+  },
+  {
+    "path": "JP.zip",
+    "bytes": 4960215,
+    "sha256": "25f7fd6515c75c98da4e58a6d03f3f76995edb0931416b4c0c476cb3eb304553",
+    "format": "zip",
+    "source": "https://download.geonames.org/export/dump/JP.zip"
+  },
+  {
+    "path": "106-51.png",
+    "bytes": 43822,
+    "sha256": "0b622d699caace8f74734f03da637b1b2802043bb5324683490ab7ea48562b5a",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/51.png"
+  },
+  {
+    "path": "106-52.png",
+    "bytes": 75762,
+    "sha256": "16ea9fbe4fc1b8e55f84895dc1f4ac34af341cffc7466941f6c855c1e3144d57",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/52.png"
+  },
+  {
+    "path": "106-53.png",
+    "bytes": 99447,
+    "sha256": "97ca9fe3d1bd395015cecf772b4571d4ca2599dbd309df24f196404d89b19d65",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/53.png"
+  },
+  {
+    "path": "106-54.png",
+    "bytes": 69798,
+    "sha256": "2a7c76cf829b99bacdca949bd95e4e43384ef1e5786cf1335d44debd77c4a5e6",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/54.png"
+  },
+  {
+    "path": "106-55.png",
+    "bytes": 57945,
+    "sha256": "536262aaf81038d44b8cf851038a99da68c4ea59286b150145199deea713a1ba",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/55.png"
+  },
+  {
+    "path": "106-56.png",
+    "bytes": 73146,
+    "sha256": "8b034da98faee2b8e59d9422f1114a3fbdc1fd9c8ad0a06c21763990195c0e1b",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/106/56.png"
+  },
+  {
+    "path": "107-56.png",
+    "bytes": 82763,
+    "sha256": "c2ad2a996622a6899b172fb07ee10e0c8c6035e7a3289bf6b3b79ee4cdb94464",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/107/56.png"
+  },
+  {
+    "path": "108-56.png",
+    "bytes": 76857,
+    "sha256": "71d9bedf00e3d9116961346c121ea250b4d63f2b4f9f89396af993ba1a580342",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/108/56.png"
+  },
+  {
+    "path": "109-56.png",
+    "bytes": 74901,
+    "sha256": "92b56adbb47e8860df8d4c399125c8f51ff454a2b4f3b6b591e463baf9bcef04",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/109/56.png"
+  },
+  {
+    "path": "111-43.png",
+    "bytes": 94272,
+    "sha256": "20b30804f6c3ae5499634ad919dc09a639821ffc15e7662580fd95105e423094",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/111/43.png"
+  },
+  {
+    "path": "111-44.png",
+    "bytes": 53108,
+    "sha256": "5333e371efb2ccaa995772bddffb5b570c55ff21b96dd72c45ac920d84888a75",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/111/44.png"
+  },
+  {
+    "path": "112-43.png",
+    "bytes": 75549,
+    "sha256": "bbec086f0ad772a57c8881ea013003ef3cd6909dd573217c0c0ef54c08643d70",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/112/43.png"
+  },
+  {
+    "path": "112-44.png",
+    "bytes": 88477,
+    "sha256": "8e90321141fed5a91117c59002661b9a3b09f6135e3032dffadc7ab6b2f1c9df",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/112/44.png"
+  },
+  {
+    "path": "112-56.png",
+    "bytes": 76517,
+    "sha256": "2a4270a5e2188aad173e550395dca685dcd7df8bb1bcc916b0ada03c7edea65d",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/112/56.png"
+  },
+  {
+    "path": "113-43.png",
+    "bytes": 96237,
+    "sha256": "d7da92fd8e57518b71b34a073f9bfe782813fee096cfb3d71f323eac67f57fbc",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/113/43.png"
+  },
+  {
+    "path": "113-44.png",
+    "bytes": 82577,
+    "sha256": "5f5d3fcf75fda8ed9e8548b9ef5ae2744ed879d19b539a584bc8c766570edeb9",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/113/44.png"
+  },
+  {
+    "path": "113-56.png",
+    "bytes": 80614,
+    "sha256": "5b90a6397849104007532faffb113b9505f73284292b1a8a1d951fba200eb20a",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/113/56.png"
+  },
+  {
+    "path": "114-43.png",
+    "bytes": 59409,
+    "sha256": "1b9cfc83880b76d2c2d9832cb31248f50ef4252c7181801202bf8c5553b29f11",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/114/43.png"
+  },
+  {
+    "path": "114-44.png",
+    "bytes": 56506,
+    "sha256": "9832db2f999564e78f358f42d0c52d37dcef019ae9b1dce0d20e7500cb82102e",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/114/44.png"
+  },
+  {
+    "path": "114-56.png",
+    "bytes": 74835,
+    "sha256": "5d0e0ce85e983094d1d8f2c7fe6f3527ef0e289696a36f5adfe9558b5942348e",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/114/56.png"
+  },
+  {
+    "path": "115-43.png",
+    "bytes": 48957,
+    "sha256": "4bd271710ac298d428d585aa26418de9444f5704d22feaaaadcb7d6dc5ab898f",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/115/43.png"
+  },
+  {
+    "path": "115-44.png",
+    "bytes": 50067,
+    "sha256": "3d498911876c6acdc872020e2814554fbb2519632ccb21eb7aad31f64f01d795",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/115/44.png"
+  },
+  {
+    "path": "115-56.png",
+    "bytes": 83201,
+    "sha256": "5128f4b2b70d0732e27c38fb298cd88bb34656c54a71bac730d1ee45602bc313",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/115/56.png"
+  },
+  {
+    "path": "116-43.png",
+    "bytes": 39440,
+    "sha256": "85d65b1de35b3ac5a364f8217a8fd4fa25f77791e956e1305832b5161fe61f74",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/116/43.png"
+  },
+  {
+    "path": "116-44.png",
+    "bytes": 51412,
+    "sha256": "94c2aca048458489c23da678b38f991e2b85c8fba2f2af07b2fdf6716957758a",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/116/44.png"
+  },
+  {
+    "path": "117-44.png",
+    "bytes": 53812,
+    "sha256": "91b15e5384bd10144dfd2e1a85a3b7bb468316b8ff394714ccfa519062386fe3",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/44.png"
+  },
+  {
+    "path": "117-45.png",
+    "bytes": 74279,
+    "sha256": "8a5a62b79efda00762962981cd8794c68008e6e0fcff4a878f821ce1740c19af",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/45.png"
+  },
+  {
+    "path": "117-46.png",
+    "bytes": 67217,
+    "sha256": "d50ec423dbceefaa681bc36158115f684fe4cc49775b93e69bd29e47643a2581",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/46.png"
+  },
+  {
+    "path": "117-47.png",
+    "bytes": 49689,
+    "sha256": "05d31535379414ce77d3ab247d8a3f8b4a8a08eb3ee81f8b104651b509cc14ab",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/47.png"
+  },
+  {
+    "path": "117-48.png",
+    "bytes": 59192,
+    "sha256": "2584c6b34093d38de38a4be35fdf331ecc2bc5f2f7dd5c689d535ec1e73a32f8",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/48.png"
+  },
+  {
+    "path": "117-49.png",
+    "bytes": 54360,
+    "sha256": "a5ab53c75c5597fa777c2630035b42b919792f6117301cc5a3a86f4dc1e4137e",
+    "format": "png",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/7/117/49.png"
+  },
+  {
+    "path": "mt.csv",
+    "bytes": 75241,
+    "sha256": "77036716b1609208217726d6256dbd26398fcc2996ba633e2963ba1fff000237",
+    "format": "csv",
+    "source": "https://raw.githubusercontent.com/anineco/map-jpn-org/d9ede321039febe41cb16855c2b84ea9b4898b9b/mt.csv"
+  },
+  {
+    "path": "official.csv",
+    "bytes": 78800,
+    "sha256": "461f7c5fddc3d4a947a6acb3335e5f73e3dfb3e1f0d8a8acb285e1bcac2ca8fc",
+    "format": "csv",
+    "source": "https://web1.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv"
+  },
+  {
+    "path": "old-app-response.html",
+    "bytes": 3325,
+    "sha256": "7518b9dfd260e22f08cbe4e9f39f1718026b4e965d6411801b900507b750a78a",
+    "format": "html",
+    "source": "https://ai-n-meizan.ripeoak128.chatgpt.site/app-response.html"
+  },
+  {
+    "path": "ai_n_meizan_v2_model.tar.gz",
+    "bytes": 30340818,
+    "sha256": "864949c5cb162cc570f523c0e081413f9a16c08b912256109a2c340d23a44c9d",
+    "format": "gz",
+    "source": "local"
+  },
+  {
+    "path": "features_v2.npz",
+    "bytes": 17721070,
+    "sha256": "ea0d554a63be6f113763600e230d0549e90d15f2771a1c64ad1d10a434b1f896",
+    "format": "npz",
+    "source": "local"
+  },
+  {
+    "path": "v14_features_partial.npz",
+    "bytes": 17755993,
+    "sha256": "fdd66240525c87dc581559414454b99c09219624d4e759ced365a8f4aa04aa78",
+    "format": "npz",
+    "source": "local"
+  },
+  {
+    "path": "features_v2.npz",
+    "bytes": 17721070,
+    "sha256": "ea0d554a63be6f113763600e230d0549e90d15f2771a1c64ad1d10a434b1f896",
+    "format": "npz",
+    "source": "local"
+  }
+]

@@ -1,2 +1,42 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI-n名山</title><style>body{margin:0;background:#f5f1ea;color:#151515;font-family:serif;line-height:1.8}main{max-width:720px;margin:48px auto;padding:24px}article{background:#fff8;border:1px solid #bbb;padding:24px}a{color:inherit}h1{margin-top:0}small{color:#666}</style></head><body><main><p><a href="../">← トップページ</a></p><article><h1>AI-n名山</h1><p><strong>v14 開発中</strong></p><p>地形と可視性の記述子を用いて、日本の山を評価するプロジェクトです。新日本五百名山に対応するモデルを再構築しています。</p><p>現在、正式な再学習と全国ランキングの検証は未完了です。</p><p><a href="https://ai-n-meizan.ripeoak128.chatgpt.site">従来版のサイト（v13）</a>（接続状況未確認）</p><p><a href="https://github.com/isnsicr/isnsicr.github.io/tree/main/ai-n-meizan">開発資料・ソースコード</a></p><small>地形データ：FABDEM (University of Bristol / Fathom)、Terrarium。FABDEM派生ランキングは CC BY-NC-SA 4.0 に従い非商用公開予定。</small></article></main></body></html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI-n名山｜全国の山岳ランキング</title>
+<meta name="description" content="日本の山頂候補103,536座を地形・可視性から評価。全国と都道府県の順位、地図、記述子の寄与を比較できます。">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header><nav><a href="../">← トップページ</a><span><a href="#method">評価方法</a>　<a href="#results">検証結果</a></span></nav>
+<div class="hero"><div><small>日本の山岳ランキング　/　v14</small><h1>AI-n名山</h1><p>高さ、独立性、見渡せる広さ。地形から全国の山を読み解く。</p></div>
+<div class="total"><b>103,536</b> 座<br><small>全国の山頂候補</small></div></div></header>
+<main><div class="notice">新五百名山は501項目中445件を暫定同定しました。未割当の56件は新五百名山の教師に含めていません。 <a href="#method">詳細を見る</a></div>
+<section class="filters">
+<label>山名・ID<input id="query" type="search" placeholder="富士山、槍ヶ岳…"></label>
+<label>都道府県<select id="pref"><option value="">全国</option></select></label>
+<label>並び順<select id="sort"><option value="11">AI評価順</option><option value="4">標高</option><option value="5">プロミネンス</option><option value="6">アイソレーション</option><option value="7">Jut_area</option><option value="8">国内可視面積</option><option value="9">全球可視面積</option></select></label>
+<label>上位 N 座<input id="limit" type="number" min="1" max="103536" value="100"></label>
+<button id="clear">条件をリセット</button></section>
+<div class="group"><h2 id="count" aria-live="polite">全国データを読み込み中…</h2><button id="csv">表示分をCSV保存</button></div>
+<article><div class="mapbox"><canvas id="map" width="1120" height="1140" aria-label="全国の山頂分布。範囲をドラッグして絞り込み"></canvas>
+<div class="group"><button id="reset">範囲解除</button><button id="png">地図をPNG保存</button></div>
+<p>橙色は表示の先頭10座。ドラッグで範囲を指定し、点を選ぶと詳細を表示します。</p>
+<details><summary>緯度・経度で指定</summary><div class="coords">
+<label>南<input id="south" type="number" step="any" value="24"></label><label>北<input id="north" type="number" step="any" value="46"></label>
+<label>西<input id="west" type="number" step="any" value="122"></label><label>東<input id="east" type="number" step="any" value="146"></label></div>
+<button id="apply">範囲を適用</button></details></div>
+<div class="list"><aside><table><thead><tr><th>全国<th id="local">県内<th>山名 / 座標<th>スコア<th>標高 m<th>P m<th>I km</tr></thead><tbody></tbody></table>
+<button id="next">さらに100座を表示</button></aside>
+<p>山名を選ぶと地形指標と寄与を表示します。P はプロミネンス、I はアイソレーション。絞り込み後も全国順位と県内順位は変わりません。</p></div></article>
+<section class="card" id="detail"><div class="group"><h2>山頂の比較</h2><button id="keep">比較相手に固定</button></div>
+<div id="summit">一覧から山頂を選んでください。</div><div id="bars"></div>
+<details><summary>寄与の読み方</summary><p>スコアそのものを説明する置換順序による近似SHAP値です。全国候補から固定乱数で一様抽出した16座を背景に、それぞれ順序と逆順の2通り、計32経路で計算します。各経路で背景の特徴を一つずつ対象の値に置き換え、出力差を平均します。特徴間の相関は条件付けません。</p><p>緑は加点方向、橙は減点方向です。基準値と符号付き寄与の和が評価値になります。割合は絶対値の合計を100%とした目安です。小さな差には近似誤差が含まれます。</p></details></section>
+<section id="method"><h2>評価方法</h2><p>日本百名山・二百名山・三百名山、山と溪谷社の新五百名山、日本の山1000の照合地点を順に累積しました。旧四百〜六百名山は教師階層から外しました。新五百名山は名称・別名・地域・座標などで照合した422件と、山域の代表峰など23件を採用しました。国師ヶ岳など別の山頂と区別できない項目は保留しています。日本の山1000は旧照合表の978地点を使用しました。</p>
+<p>母集団は旧版の全候補です。県境では複数県に所属することがあります。所属未登録の54座は全国と「所属未設定」に表示します。山名のない地点は座標で示します。標高は候補データ由来のため公式標高と異なります。登山ルートの判断には使えません。</p>
+<div id="spec"></div>
+<p>可視性にはTerrarium z7を用い、地球半径6,371 km、屈折なし、方位0.5°・距離500 mとしました。国内は正仰角かつ遮蔽補正後のJutが正の陸域、全球は海面・見下ろし・遠方の高地を含みます。試験7座で0.25°・250 m設定と比べた最大相対差はJut 44.8%、国内面積2.6%、全球面積7.7%でした。特にJutはサンプリングの影響を受けます。</p></section>
+<section id="results"><h2>全国検証</h2><p>下表は採用した暫定教師集合への学習内適合です。原資料501件すべての同定や未知の山への汎化性能は保証しません。マージンは集合内の最低点から集合外の最高点を引いた値です。</p>
+<div id="report"></div></section>
+<footer><h2>出典・研究資料</h2>
+<p><a href="https://research-information.bris.ac.uk/en/datasets/fabdem-2/">FABDEM</a> © University of Bristol / Fathom。派生ランキングは <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> で非商用公開します。</p>
+<p><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles / Terrarium</a>（ETOPO1 © NOAA、SRTM © NASA ほか）、<a href="https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html">国土地理院「日本の主な山岳標高」</a>、<a href="https://github.com/anineco/map-jpn-org">map-jpn-org</a>、<a href="https://www.geonames.org/">GeoNames</a>（CC BY 4.0）、<a href="https://www.yamakei.co.jp/products/2826901626.html">山と溪谷社『47都道府県から選ぶ 日本五百名山』</a>、<a href="https://ndlsearch.ndl.go.jp/books/R100000002-I000002212207">『日本の山1000』</a>。非公式の研究プロジェクトです。</p>
+<a href="https://github.com/isnsicr/isnsicr.github.io/tree/main/ai-n-meizan">計算コード・データ</a>　<a href="data/validation.json">検証JSON</a>　<a href="https://ai-n-meizan.ripeoak128.chatgpt.site/">旧版 v13</a>　<a href="#">先頭へ ↑</a></footer></main>
+<script src="assets/app.js"></script></body></html>
