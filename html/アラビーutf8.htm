@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アラビー</title>
+<style>
+:root{--ink:#282724;--red:#933e2f;--paper:#faf8f1}
+body{margin:0;color:var(--ink);background:var(--paper);height:100vh;height:100dvh;display:flex;flex-direction:column}
+main{flex:1;min-height:0;direction:rtl;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#c7bbac transparent}
+article{direction:ltr;writing-mode:vertical-rl;text-orientation:mixed;box-sizing:border-box;height:100%;width:max-content;padding:clamp(22px,7vh,86px) clamp(28px,6vw,105px);font:clamp(18px,2.45vh,24px)/2 "Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP","IPAexMincho",serif;letter-spacing:.045em;line-break:strict}
+h1{font-size:1.68em;font-weight:500;line-height:1.5;letter-spacing:.32em;margin:1.1em 0 0 1.4em}
+p{margin:0;text-indent:1em;text-align:justify;hanging-punctuation:allow-end}
+.hang{display:inline-block;inline-size:0;white-space:nowrap;text-indent:0;vertical-align:baseline}
+/* Japanese punctuation: remove redundant half-em spacing between adjacent marks. */
+article{text-spacing-trim:space-first}
+.punct-tight{margin-inline-end:-.5em}
+.punct-tight.hang{margin-inline-end:0}
+.dialogue{text-indent:0}
+footer{display:flex;align-items:center;justify-content:center;gap:1em;border-top:1px solid #ded9cf;padding:7px 12px calc(7px + env(safe-area-inset-bottom));font:14px system-ui,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:10px;white-space:nowrap}
+button:hover{color:var(--red)}
+button:disabled{opacity:.32;cursor:default}
+input{direction:rtl;accent-color:var(--red);width:min(40vw,420px);min-width:40px;cursor:pointer}
+</style>
+<main tabindex="0" aria-label="本文。左へ進み、右へ戻ります">
+<article>
+<h1>アラビー</h1>
+<p>ノース・リッチモンド通りは行き止まりになっていて、クリスチャン・ブラザーズ校が少年たちを解放する時刻を除けば静かな通りだった。どん詰まりの四角い敷地には隣家からぽつんと離れて二階建ての空き家が建っていた。通りのほかの家々はその内側の真っ当な暮らしを自覚したような茶色い澄まし顔を向け合っていた。</p>
+<p>うちの前にこの家を借りていた司祭は奥の客間で死んでいたらしい。どの部屋も長いこと閉め切ってあったせいで空気は黴臭くよどんでおり、台所の裏の物置部屋には古い反故が散らばっていた。その中に紙表紙の本を何冊か見つけたが、ページは波を打ち、湿っていた。『アボット』（ウォルター・スコット）、『敬虔なる聖体拝領者』、『ヴィドック回想録』。最後のがいちばん気に入った。紙が黄色くなっていたからだ。荒れた裏庭の真ん中には林檎の木が一本あった。灌木が何本か伸び放題になっており、故人の錆びた自転車用空気入れがその下で見つかった。とても慈悲深い司祭だったらしく、遺言でお金は残らず施設に、家具は女兄弟に譲っていた。</p>
+<p>冬が来ると日は短く、夕飯を食べ終わらないうちにもう暮れかかった。通りで僕らが落ち合う頃には家々も陰気に沈んでいた。頭上の空は刻々と移り変わる紫色で、そこに向かって街灯がかぼそい明かりを掲げていた。冷気が肌を刺す中、体が火照るまで遊んだ。静かな通りに僕らの叫び声が反響した。遊んでいるうちに暗いぬかるみの裏路地を駆け抜け、小さな家々から繰り出す荒くれどもの攻撃をかいくぐり、灰捨て穴から臭いの立ち上る、暗い、雫の滴る庭の裏木戸を通り、御者が馬の毛をなでてはすいたり馬具を揺すって留め金で音楽を奏でたりする、暗くてにおいの籠もる厩へたどり着く。通りに戻ってくる頃には台所の窓の明かりが空堀に満ちていた。おじさんが角を曲がってくるのが見えると陰に隠れて、無事に家に収まるまで見ていた。玄関先までマンガンの姉さんが出てきて弟をお茶に呼びながら通りのあちこちに目を凝らすのを陰から眺めていた。それから中へ入っていくかいかないかしばらく見守って、入っていかないときは諦めて陰から出てマンガンの家の階段まで歩いていった。彼女は僕らを待っていて、半ば開いている戸からの明かりがその姿を浮かび上がらせた。弟はいつも姉さんをからかってからでなければ、言うことを聞かなかった。柵のそばに立って僕が見ていると、彼女が動くにつれて服の裾が揺れ、柔らかな綱のような髪が右へ左へ弾んだ。</p>
+<p>毎朝、表の居間の床に横になって彼女の家の玄関を見張った。ブラインドは窓の端から一インチのところまで下ろし、こちらの姿が見えないようにした。玄関先に彼女が姿を現すと胸が躍った。玄関へ駆けていき、教科書をつかんで彼女のあとを追った。片時も目を離さずにその茶色い服を追いかけ、二人の道が分かれるところまで来ると足を早めて追い越した。朝また朝と繰り返した。何気ない言葉をほんの二言三言交わしたほかは口をきいたこともなかったその人の名は僕の体じゅうの愚かな血を呼び集めるようだった。</p>
+<p>およそ恋とは縁の薄い場所にも彼女の面影は付きまとった。土曜の夕方おばさんが市場へ行くときには荷物持ちとしてついていかないといけなかった。けばけばしく明かりの燃える通りを歩き、酔っ払った男たちや値切っている女たちにもまれていると、人足たちが罵声を上げ、豚の頬の樽のそばに陣取った店の小僧たちが連祷のように甲高い呼び声を繰り返し、街頭歌手は鼻にかかる節回しでオドノヴァン・ロッサの「さあ皆さん」の歌や祖国の苦難のバラッドを歌った。これらの騒音は溶け合って僕の中で生という一つの感覚になった。聖杯を運びながら敵の群れの只中を何事もなく進んでいく空想をした。我ながら訳の分からない奇妙な祈りや賛美の言葉に交じって時折、彼女の名が唇をついて出た。目はしょっちゅう涙でいっぱいになり（なぜかは分からなかった）時には心臓から洪水のように何かが胸にあふれ出す気がした。先のことなどほとんど考えなかった。彼女にいつか話しかけることがあるかどうか、もし話しかけたとして、混乱したこの崇拝の念をどう伝えたらいいのか僕には分からなかった。けれど僕の体は竪琴のようで、彼女の言葉や仕草はその弦の上を走りつつある指のようだった。</p>
+<p>ある晩、司祭が死んでいた奥の客間に僕は入っていった。雨の降っている暗い晩で、家の中は音一つしなかった。割れている窓ガラスを通して、雨が地面を打つ音が聞こえた。鋭い水の針が水浸しの花壇でひっきりなしに跳ねた。遠くの街灯か窓の明かりが下の方に光っていた。ほとんど何も見えないのがうれしかった。五感が五感に覆いをかけたがっているようで、僕は今にも五感からすり抜けてしまいそうに感じ、両の手のひらを、震え出すほど固く押し合わせ、何度も何度も「ああ、愛よ！　ああ、愛よ！」とつぶやいた。</p>
+<p>とうとう彼女が僕に話しかけた。最初の言葉にすっかりうろたえて、何と答えたものか分からなかった。アラビーには行くかと聞いてきた。行くと答えたか、行かないと答えたか忘れてしまった。きっとすてきなバザーになるわ、是非とも行ってみたいわと彼女は言った。</p>
+<p class="dialogue">「どうして行けないの」と僕は聞いた。</p>
+<p>話しながら彼女は手首の銀のブレスレットをくるくる回した。その週は修道院学校で黙想会があるので行けないのだと言う。弟はほかの男の子二人と帽子の取りっこをしていて柵のそばには僕一人しかいなかった。柵の剣先を握った彼女が僕の方へ頭を傾けた。うちの玄関の向かいの街灯の光が彼女の首の白い曲線を捉え、首に掛かった髪を照らし、下へ流れ、柵に置いてある手を照らしていた。光は服の片側に落ち、彼女が姿勢を楽にしたので少しのぞいたペチコートの白い縁を捉えた。</p>
+<p class="dialogue">「あなたはいいな」と言われた。</p>
+<p class="dialogue">「行ったら何か買ってくるよ」と僕は言った。</p>
+<p>その晩からというもの寝ても覚めても愚かな空想が引きも切らず僕の頭を荒らしていった。その日が来るまでの退屈な日々を消し去ってしまいたかった。学校の勉強もじれったくてならなかった。夜は寝室で、昼は教室で、懸命に読もうとするページの前に彼女の面影が割り込んできた。アラビーという言葉の一音一音が、僕の魂の耽溺している静けさを通して僕に呼びかけ、東方の魔法をかけた。土曜の晩のバザーに行かせてほしいと頼むとおばさんは驚いて、フリーメイソンか何かの催しでなければいいがと言った。授業で当てられてもほとんど答えなかった。先生のにこやかな顔が険しくなるのが見えた。怠け始めたんじゃあるまいなと先生は言った。混乱した思いを一つにまとめることができなかった。社会や勉強にも我慢がならず、自分の願望の前に立ちはだかる子供の遊び、単調でみっともない子供の遊びとしか思えなくなった。</p>
+<p>土曜の朝、今夜のバザーに行きたいとおじさんに念を押した。玄関で帽子用のブラシを探してばたばたしていたおじさんはそっけなくこう答えた。</p>
+<p class="dialogue">「ああ、分かったよ」</p>
+<p>玄関におじさんがいたせいで、表の居間に入って窓辺に横になることはできなかった。家を出ても不機嫌なまま学校の方へゆっくり歩いた。湿った空気の冷たさは容赦がなかった。僕はもう胸騒ぎがしていた。</p>
+<p>夕飯時に帰ってきてもおじさんはまだ家にいなかった。まだ早い時間だった。時計をにらんでしばらく座っていたが、チクタクいう音にいら立ち始めて部屋を出た。階段を上がって二階へ行ってみた。天井が高くて寒い、誰もいない薄暗い部屋に来ると、解き放たれた気がして歌いながら部屋から部屋へ渡り歩いた。表の窓から見下ろすと通りで友達が遊んでいた。みんなの叫び声はぼんやりとしか届かず、冷たい窓ガラスに額を押し当てながら、彼女の住んでいる暗い家を眺めた。一時間もそうして立っていたかもしれない。目に映るのはただ、僕の想像が描き出した茶色い服の人影で、街灯の光が首の曲線と、柵に置いてある手と、裾の下の縁取りとにそっと触れていた。</p>
+<p>また降りていくと火のそばにマーサー夫人が座っていた。多弁な老婦人で、質屋の未亡人であり、何か慈善のために使用済みの切手を集めていた。お茶の席の噂話を僕は我慢して聞いていなければならなかった。夕食が長引いて一時間以上たってもまだおじさんは帰ってこなかった。マーサー夫人が腰を上げて帰ろうとした。残念だが、もういられない、八時を回ったし、夜の空気は体に悪いので遅くまで外にいたくないのだという。夫人が帰ってしまうと部屋の中を行ったり来たりしながら拳を握り締めていた。おばさんがこう言った。</p>
+<p class="dialogue">「今夜のところはせっかくのバザーもお預けになりそうだねえ」</p>
+<p>九時になり、玄関の戸の掛け金をおじさんが開ける音がした。独り言が聞こえ、玄関の帽子掛けが外套の重みを受けてぐらぐら揺れる音が聞こえた。それが何のしるしか僕には分かった。おじさんが夕飯を半分ほど食べたところで、バザーに行くお金をちょうだいと僕は言った。忘れられていた。</p>
+<p class="dialogue">「みんな一度寝て起きたくらいの時間だぞ」とおじさんは言った。</p>
+<p>僕は笑いもしなかった。おばさんが勢い込んでこう言った。</p>
+<p class="dialogue">「お金をやって行かせておやりなさいな。ただでさえ待たせているじゃありませんか」</p>
+<p>忘れていて本当に悪かったなとおじさんは言った。昔の諺に「勉強ばかりで遊ばなければジャックもきっと馬鹿になる」というのを信じているとおじさんは言った。どこへ行くのかと聞かれてもう一度教えると、『アラブ人が愛馬に告げる別れ』は知っているかと聞かれた。台所を出る時にはその詩の冒頭をおばさんに暗誦して聞かせようとしていた。</p>
+<p>僕はフローリン銀貨を一枚しっかりと握り、駅に向かってバッキンガム通りを大股に歩いた。買い物客でごった返し、ガス灯がぎらぎらと照りつける街の様子を見て、自分が何しに出かけてきたのか思い出した。空いた列車の三等車に乗り、席に着いた。耐え難いほど待たされた挙げ句、列車は駅をゆっくりと出ていった。列車はあばら家の間をはうように進み、きらきら光る川を渡った。ウェストランド・ロウ駅で車両の扉に大勢の人が押し寄せてきたが、赤帽たちはバザーのための特別列車だからと言って人々を押しやった。がらんとした車両に相変わらず一人にされた。数分もすると列車は木製のにわか作りのホームに止まった。通りへ出て、時計の文字盤が照らされているのを見ると十時十分前だった。目の前に、あの魔法のような名を掲げた大きな建物があった。</p>
+<p>六ペンスの入口がどこにも見当たらなかったが、バザーが閉まってしまうのが怖くて急いで回転木戸を抜け、くたびれた顔の男に一シリングを渡した。気がつくと大きな会場にいて天井と床の中ほどを回廊が囲繞していた。売り場はほとんど閉まっており、会場の大半は闇に沈んでいた。この静けさには覚えがあった。礼拝が終わったあとの教会を満たす静けさだ。バザーの真ん中まで僕はおずおずと歩いていった。まだ開いている売り場の周りに何人かが集まっていた。「カフェ・シャンタン」と色付きの電球でつづった幕の前で二人の男が盆の上のお金を数えていた。硬貨の落ちる音が聞こえた。</p>
+<p>自分が何をしに来たのかやっとのことで思い出し、売り場の一つに近寄って磁器の花瓶や花模様の茶器をしげしげと眺めた。店の入口では若い女の人が若い紳士二人と笑いながら話していた。三人のイングランド訛りに気づいた僕はぼんやりとその話を聞いた。</p>
+<p class="dialogue">「あら、そんなこと一言も言ってないわ」</p>
+<p class="dialogue">「おや、言ったじゃないか」</p>
+<p class="dialogue">「あら、言わないわよ」</p>
+<p class="dialogue">「言ったよねえ」</p>
+<p class="dialogue">「ああ、僕も聞いたよ」</p>
+<p class="dialogue">「あら、なんて……法螺吹き！」</p>
+<p>僕に気がついた若い女の人がこちらへ来て、何かお求めですかと聞いた。声の調子は誘うようではなく、義務感から声をかけたというふうだった。売り場の暗い入口の両脇に東洋の衛兵のように立つ大きな壺をおずおずと見やって僕はこうつぶやいた。</p>
+<p class="dialogue">「いや、別に」</p>
+<p>若い女の人は花瓶の一つの位置を直してから二人の青年のところへ戻っていった。同じ話を三人は繰り返した。一度か二度、若い女の人が肩の上から僕をちらりと見た。</p>
+<p>いても無駄なことは分かっていたが、本当に売り物に引かれているように見せたくてしばらく売り場の前を離れずにいた。それからゆっくり背を向け、バザーの真ん中を歩いていった。ポケットの中の一ペニー銅貨を二枚落として六ペンス銀貨に当てた。回廊の端から、光が消えたぞと叫んでいる声が聞こえた。会場の上の方はもうすっかり暗くなっていた。</p>
+<p>闇を仰ぐと、虚栄に駆られ嘲られている我が身が浮かび、両の目は苦悶と怒りに焼けた。</p>
+</article>
+</main>
+<footer>
+<button id="next">← 進む</button>
+<input type="range" min="0" max="1000" value="0" aria-label="読書位置">
+<button id="back">戻る →</button>
+</footer>
+<script>
+const book=document.querySelector('main'), slider=document.querySelector('input');
+const next=document.querySelector('#next'), back=document.querySelector('#back');
+const extent=()=>book.scrollWidth-book.clientWidth;
+function sync(){
+ const pos=Math.abs(book.scrollLeft);
+ slider.value=Math.round(1000*pos/(extent()||1));
+ next.disabled=pos>=extent()-1;
+ back.disabled=pos<1;
+}
+function turn(sign){book.scrollBy({left:sign*Math.max(100,book.clientWidth-55)})}
+next.onclick=()=>turn(-1);
+back.onclick=()=>turn(1);
+slider.oninput=()=>book.scrollLeft=-extent()*slider.value/1000;
+book.addEventListener('scroll',sync);
+book.addEventListener('wheel',e=>{
+ if(e.ctrlKey||e.shiftKey||Math.abs(e.deltaX)>=Math.abs(e.deltaY)) return;
+ e.preventDefault();
+ book.scrollLeft-=e.deltaY*(e.deltaMode===1?36:e.deltaMode===2?book.clientWidth:1);
+},{passive:false});
+document.addEventListener('keydown',e=>{
+ if(e.target===slider||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(['ArrowLeft','PageDown'].includes(e.key))turn(-1);
+ else if(['ArrowRight','PageUp'].includes(e.key))turn(1);
+ else return;
+ e.preventDefault();
+});
+// Allow a final comma or full stop to extend into the bottom margin
+// in browsers without native Japanese hanging punctuation.
+if (!CSS.supports('hanging-punctuation','allow-end')) {
+ const marks=[];
+ for (const p of book.querySelectorAll('p')) {
+   const parts=p.textContent.split(/([、。])/);
+   p.replaceChildren();
+   parts.forEach((part,i)=>{
+     if(i%2===0){p.append(part);return}
+     const mark=document.createElement('span');
+     mark.textContent=part;
+     marks.push(mark);
+     p.append(mark);
+   });
+ }
+ function layout(){
+   for(const mark of marks)mark.classList.remove('hang');
+   const bounds=marks[0].parentElement.getBoundingClientRect();
+   const em=parseFloat(getComputedStyle(marks[0]).fontSize);
+   for(const mark of marks){
+     // A forbidden line-initial mark usually takes one preceding kana with it.
+     if(mark.getBoundingClientRect().top>bounds.top+3*em)continue;
+     mark.classList.add('hang');
+     const rect=mark.getBoundingClientRect();
+     if(rect.top+em<=bounds.bottom || rect.top<bounds.bottom-1.05*em)
+       mark.classList.remove('hang');
+   }
+   sync();
+ }
+ new ResizeObserver(layout).observe(book);
+ document.fonts.ready.then(layout);
+}
+// Fallback for browsers without native adjacent punctuation trimming.
+if (!CSS.supports('text-spacing-trim','space-first')) {
+ const closing='、。）」』】〕〉》］｝', opening='（「『【〔〈《［｛';
+ for (const p of book.querySelectorAll('p')) {
+   const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);
+   const nodes=[]; while(walker.nextNode())nodes.push(walker.currentNode);
+   const chars=nodes.map(n=>n.data).join('');
+   let offset=0;
+   for(const node of nodes){
+     const value=node.data, fragment=document.createDocumentFragment();
+     let changed=false;
+     for(let i=0;i<value.length;i++){
+       const a=value[i], b=chars[offset+i+1]||'';
+       const tight=b && ((closing.includes(a)&&(closing.includes(b)||opening.includes(b))) || (opening.includes(a)&&opening.includes(b)));
+       if(tight){
+         changed=true;
+         if(value.length===1 && node.parentElement.tagName==='SPAN'){
+           node.parentElement.classList.add('punct-tight');
+           changed=false; break;
+         }
+         const span=document.createElement('span'); span.className='punct-tight'; span.textContent=a; fragment.append(span);
+       }else fragment.append(a);
+     }
+     if(changed)node.replaceWith(fragment);
+     offset+=value.length;
+   }
+ }
+}
+window.addEventListener('resize',sync);
+document.fonts.ready.then(sync);
+sync();
+</script>
+</html>
